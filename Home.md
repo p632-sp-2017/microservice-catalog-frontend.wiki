@@ -2,11 +2,12 @@ Welcome to the microservice-catalog-frontend wiki!
 
 1) To install Node
     
-   For macOS Users:
-	brew update
-	brew install node
+   For MacOS Users:
+        1) brew update
+	2) brew install node
 					
    For Windows Users:
+   
    Step 1:
    Open the official page for Node.js downloads and download Node.js for Windows by clicking the "Windows Installer" 
    option. Here is the link for the official page: https://nodejs.org/en/ 
