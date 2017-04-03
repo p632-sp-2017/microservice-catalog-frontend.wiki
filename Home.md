@@ -1,4 +1,4 @@
-Welcome to the microservice-catalog-frontend wiki!
+# Welcome to the microservice-catalog-frontend wiki!
 
 The IDE used for frontend is Atom. The following are the softwares needed to be installed for the project.
 
