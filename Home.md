@@ -1,8 +1,8 @@
 # Welcome to the microservice-catalog-frontend wiki!
 
-The IDE used for frontend is Atom. The following are the softwares needed to be installed for the project.
+The following are the softwares or libraries needed to be installed for the project.
 
-1) To install Node
+### 1) To install Node
     
    For MacOS Users:  
         1) brew update  
