@@ -1,5 +1,7 @@
 Welcome to the microservice-catalog-frontend wiki!
 
+The IDE used for frontend is Atom. The following are the softwares needed to be installed for the project.
+
 1) To install Node
     
    For MacOS Users:
@@ -28,8 +30,22 @@ Welcome to the microservice-catalog-frontend wiki!
 	
    This would install Node.js
 
-2) Install Yarn or npm
+2) Install Yarn
 
    Mac Users:
        1. brew install yarn
-       2. brew install npm
+
+
+3) Developing a React application:
+
+   Create-React-App can be used to build react applications. It sets up the required development environment.
+   
+   To Install create react app
+   1. yarn install create-react-app
+   
+   To Create a new React project and run it:
+   2. create-react-app <project name>
+      cd <project name>
+      yarn install
+      yarn start
+
