@@ -46,9 +46,9 @@ The IDE used for frontend is Atom. The following are the softwares needed to be 
    
    To Create a new React project and run it:
 
-   2. create-react-app <project name>
+   2. create-react-app microServiceReactApplication
 
-      cd <project name>
+      cd microServiceReactApplication
 
       cd src/main/app
 
@@ -56,3 +56,10 @@ The IDE used for frontend is Atom. The following are the softwares needed to be 
 
       yarn start
 
+4) Developing a Java Spring Boot application and integrating it with React application.
+
+   Create a Java Spring boot application using Spring Tool Suite or Eclipse. Add all the dependencies present in     pom.xml of microservice-catalog-frontend.
+
+   Place the entire ‘app’ folder of microServiceReactApplication in the ‘src/main’ of Spring Boot Application.
+
+   Go to microservice-catalog-frontend/src/main/resources/application.properties and configure the server port and specify zuul properties.
