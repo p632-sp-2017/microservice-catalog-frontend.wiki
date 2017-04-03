@@ -5,7 +5,7 @@ The IDE used for frontend is Atom. The following are the softwares needed to be 
 1) To install Node
     
    For MacOS Users:
-        1) brew update
+        1) brew update  
 	2) brew install node
 					
    For Windows Users:
