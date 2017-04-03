@@ -2,38 +2,34 @@
 
 The following are the softwares or libraries needed to be installed for the project.
 
-### 1) To install Node
+### 1) To install Node JS
     
    For MacOS Users:  
-        1) brew update  
-	2) brew install node
+        *  brew update  
+	*  brew install node
 					
    For Windows Users:
    
-   Step 1:
-   Open the official page for Node.js downloads and download Node.js for Windows by clicking the "Windows Installer" 
-   option. Here is the link for the official page: https://nodejs.org/en/ 
+   * Open the official page for Node.js downloads and download Node.js for Windows by clicking the "Windows Installer" 
+   option. You can find the link for downloading Node.js by clicking [here](https://nodejs.org/en/download/)
 
-   Step 2:
-   Run the downloaded Node.js .msi Installer - including accepting the license, selecting the destination, and 
-   authenticating for the install.
-   This requires Administrator privileges, and you may need to authenticate
+   * Run the downloaded Node.js .msi Installer for the appropriate windows version (32 or 64 bit) - including accepting the license, selecting the destination, and authenticating for the install. This requires Administrator privileges, and you may need to authenticate
+		
+   * To ensure Node.js has been installed, 
+        run node -v in your terminal - you should get something like v6.9.5
 
-   Step 3:					
-   To ensure Node.js has been installed, 
-       run node -v in your terminal - you should get something like v6.9.5
-
-   Step 4:
-   Update your version of npm with 
-	npm install npm --global /* Update the `npm` CLI client */
+   * Update your version of npm with 
+	npm install npm --global /* Updates the `npm` CLI client */
 	This requires Administrator privileges, and you may need to authenticate
 	
-   This would install Node.js
+   ### This would install Node.js
 
 2) Install Yarn
 
    Mac Users:
        1. brew install yarn
+
+   Windows Users:
 
 
 3) Developing a React application:
