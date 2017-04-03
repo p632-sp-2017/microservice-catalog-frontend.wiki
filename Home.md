@@ -41,11 +41,18 @@ The IDE used for frontend is Atom. The following are the softwares needed to be 
    Create-React-App can be used to build react applications. It sets up the required development environment.
    
    To Install create react app
+
    1. yarn install create-react-app
    
    To Create a new React project and run it:
+
    2. create-react-app <project name>
+
       cd <project name>
+
+      cd src/main/app
+
       yarn install
+
       yarn start
 
