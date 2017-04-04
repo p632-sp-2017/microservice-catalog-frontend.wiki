@@ -7,7 +7,7 @@ This document defines the stack used by microservice-catalog team to build their
 For our microservice-catalog front end application we have used "Boron" (v6) version of NodeJS and NPM. In order to install Node and NPM on a developer's machine we recommend the use of the [Node Version Manager (NVM)](https://github.com/creationix/nvm) or [NVM Windows](https://github.com/nodejs/node) depending on your operating system. This allows you to maintain multiple installations of NodeJS and switch between them if different projects use different versions.  We recommend using our local NPM repository for downloading and publishing dependencies.
 For working with JavaScript and other front-end assets there are a number of very good editors available:  
 ### Visual Studio Code ### - Version 1.6 or higher is recommended.  Use this editor for front-end assets if your team does not have another preference.  
-### IntelliJ IDEA ### - Version 16 or higher is recommended.  This is a fairly pricey piece of software so it may not be worth the investment unless you are also using it for Java development.  
+### IntelliJ IDEA - Version 16 or higher is recommended. This is a fairly pricey piece of software so it may not be worth the investment unless you are also using it for Java development.  
 ### Atom ###
 ### Sublime Text ###  
 
