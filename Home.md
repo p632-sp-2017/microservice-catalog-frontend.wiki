@@ -1,10 +1,10 @@
 # Microservice catalog Front-end Stack
 
 ## Disclaimer
-This document defines the stack used by microservice-catalog team to build their front-end assets which includes JavaScript (React and Redux libraries), HTML, CSS, images, fonts and any other assets which are served to a client through the browser.  This is meant as a guide to help you get started with JavaScript development with React and Redux along with basic of HTML and CSS.
+This document defines the stack used by microservice-catalog team to build their front-end assets which includes JavaScript (React and Redux libraries), HTML, CSS, images, fonts and any other assets which are served to a client through the browser.  This is meant as a guide to help you get started with JavaScript development with React and Redux along with HTML and CSS.
 
-Developer Setup  
-For our microservice-catalog front end application we have used "Boron" (v6) version of NodeJS and NPM. In order to install Node and NPM on a developer's machine we recommend the use of the [Node Version Manager (NVM)](https://github.com/creationix/nvm) or NVM Windows depending on your operating system
+## Developer Setup  
+For our microservice-catalog front end application we have used "Boron" (v6) version of NodeJS and NPM. In order to install Node and NPM on a developer's machine we recommend the use of the [Node Version Manager (NVM)](https://github.com/creationix/nvm) or [NVM Windows](https://github.com/nodejs/node) depending on your operating system.
 
 The following are the softwares or libraries needed to be installed for the project.
 
