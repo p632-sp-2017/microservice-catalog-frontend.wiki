@@ -28,8 +28,8 @@ NPM uses a file named package.json as a manifest of the various dependencies you
 ***
 ## Recommended Packages
 The following are recommended packages which should be useful in nearly any project.  
-**babel-polyfill** provides polyfills for Promises and other ES2015 language features.  This should be included in any project which uses ES2015 to avoid cross-browser compatibility issues.    
-**React** (15.x or later)    
+**[babel-polyfill](https://www.npmjs.com/package/babel-polyfill)** provides polyfills for Promises and other ES2015 language features. This should be included in any project which uses ES2015 to avoid cross-browser compatibility issues.    
+**[React](https://www.npmjs.com/package/react)** (15.x or later)    
 **Redux** - Preferred library for managing state in React components.  
 **react-redux** provides bindings to allow you to use Redux with React components.  
 **whatwg-fetch** provides polyfills to ensure cross-browser support for the fetch API which is the preferred mechanism for making AJAX requests.    
@@ -41,19 +41,18 @@ These packages have been used on multiple projects and are useful if you need to
 **esdoc-es7-plugin** provides support for ESDoc to understand ES2016 code.  
 **Lodash (v4.x or later)** provides modular functions which extend the JavaScript language in useful ways. A decent number of the functions contained here are being replaced by ES2015/ES2016 code so make sure you actually need this package before using it.  
 **Moment** provides useful functions for working with dates and times.  
-**React Router** supports client-side routing for views built with React.  
-**React Router Redux** is also useful if you are using Redux and want to synchronize your routing state to a store.
+**React Router** supports client-side routing for views built with React.    
+**React Router Redux** is also useful if you are using Redux and want to synchronize your routing state to a store.  
 Redux middleware can be useful to chain operations, perform asynchronous operations and other useful things:
-redux-actions provides Flux standard action creators.  
-redux-promise allows your action creators to return a promise so the action is not dispatched until the promise is fulfilled
-redux-rx allows your action creators to return observables
-redux-thunk allows your action creators to return functions which can be useful for chaining multiple actions
-Redux Form allows you to store a form's state with Redux and provides lifecycle methods for tying in operations like form validation.
-RxJS (5.0.x or later) provides reactive extensions for JavaScript.
+redux-actions provides Flux standard action creators.    
+redux-promise allows your action creators to return a promise so the action is not dispatched until the promise is fulfilled.  
+redux-thunk allows your action creators to return functions which can be useful for chaining multiple actions.  
+Redux Form allows you to store a form's state with Redux and provides lifecycle methods for tying in operations like form validation.  
+RxJS (5.0.x or later) provides reactive extensions for JavaScript.  
 
 
 ## JavaScript Testing
-The create-react-app README and Redux testing page are two great sources for examples and desriptions of how to get started testing your React and Redux components. The default test runner is Jest and uses jsdom to provide some objects which you might need from a normal browser environment.  In addition to the dependencies listed above for your application code we also recommend the following to assist with testing:
+The create-react-app README and Redux testing page are two great sources for examples and desriptions of how to get started testing your React and Redux components. The default test runner is Jest and uses jsdom to provide some objects which you might need from a normal browser environment.  In addition to the dependencies listed above for your application code we also recommend the following to assist with testing:  
 deep-freeze allows you to freeze objects and an error will be thrown if the object is mutated.  This is useful for ensuring a function does not have any side effects.
 Enzyme provides extended testing functionality for React components.  This should be preferred over using the testing tools provided from the React project directly.
 Jest is also the preferred assertion library but there are some others worth mentioning if you prefer them:
