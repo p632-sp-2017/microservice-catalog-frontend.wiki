@@ -17,4 +17,4 @@ This wiki page explains about the developer setup - stating all the necessary so
 
 * Install Atom: Atom is a very good IDE for developing Javascript code. It has many plugins for writing code conveniently. Other potential IDEs that can be used are Sublime text or IntelliJ IDEA.
 
-* Install create-react-app: Yarn can be used to globally install create-react-app. It is used to build react applications and sets up the required development environment. Use **yarn install –g create-react-app** to install it.
+* Install create-react-app: Yarn can be used to globally install create-react-app. It is used to build react applications and it sets up the required development environment. Use **yarn install –g create-react-app** to install it.
