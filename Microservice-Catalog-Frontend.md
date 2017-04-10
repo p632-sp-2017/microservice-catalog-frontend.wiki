@@ -25,7 +25,7 @@ This wiki page explains about the developer setup - stating all the necessary so
 
 # Getting Started:
 
-The first step in developing this application is by creating a new Javascript react project using create-react-app. To initialize a new project and run it, use
+The first step in developing this application is to create a new Javascript React project using create-react-app. To initialize a new project and run it, use
 
 * create-react-app microServiceReactApplication
 
