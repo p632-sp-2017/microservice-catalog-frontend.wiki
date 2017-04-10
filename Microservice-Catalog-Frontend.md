@@ -25,19 +25,21 @@ This wiki page explains about the developer setup - stating all the necessary so
 
 # Getting Started:
 
-The first step in developing this application is to create a new Javascript React project using create-react-app. To initialize a new project and run it, use
+1. The first step in developing this application is to create a new Javascript React project using create-react-app. To initialize a new project and run it, use
 
-* create-react-app microServiceReactApplication
+   * create-react-app microServiceReactApplication
 
-This creates modules for building, testing, and packaging frontend assets and creates the required development environment. The next step shows how to start or run this application. For this, navigate to the ‘app’ folder of the generated application.
+   This creates modules for building, testing, and packaging frontend assets and creates the required development environment. The next step shows how to start or run this application. For this, navigate to the ‘app’ folder of the generated application.
 
-* cd src/main/app
+   * cd src/main/app
 
-* yarn install
+   * yarn install
 
-Running yarn install command before running the project for the first time will download and install all the stated dependencies needed for a successful compilation and run.
+   Running yarn install command before running the project for the first time will download and install all the stated dependencies needed for a successful compilation and run.
 
-* yarn start
+   * yarn start
 
-This command will start the application and opens the web browser that depicts everything developed using frontend assets.  
+   This command will start the application and opens the web browser that depicts everything developed using frontend assets.    
+
+2. The second step is to create a Java Spring Boot application using Eclipse IDE or Spring Tool Suite. The React application created previously is supposed to be integrated with the Java application as the project needs additional functionalities provided by Java. One of such functionalities the frontend application uses is Zuul – a service built to enable security, dynamic routing, and monitoring.
 
