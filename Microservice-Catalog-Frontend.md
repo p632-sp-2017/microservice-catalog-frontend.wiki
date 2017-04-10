@@ -46,3 +46,6 @@ This wiki page explains about the developer setup - stating all the necessary so
    This command will start the application and opens the web browser that depicts everything developed using frontend assets.    
 
 2. The second step is to create a Java Spring Boot application using Eclipse IDE or Spring Tool Suite. The React application created previously is supposed to be integrated with the Java application as the project needs additional functionalities provided by Java. One of such functionalities the frontend application uses is _Zuul_ – a service built to enable security, dynamic routing, and monitoring.
+
+To do so, place the entire ‘app’ folder of microServiceReactApplication in the ‘src/main’ of Spring Boot Application.
+Go to microservice-catalog-frontend/src/main/resources/application.properties and configure the server port and specify zuul properties.
