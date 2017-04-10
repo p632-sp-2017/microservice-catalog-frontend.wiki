@@ -4,4 +4,17 @@ Microservice Catalog project provides a comprehensive list of all the microservi
 
 MicroService-Catalog-Frontend is an application that contains the frontend assets of the project Microservice Catalog. The frontend contains a Java Spring Boot application that holds the JavaScript code developed with React and all the configuration files required to deliver the information on the client side browser.
 
-This wiki page explains about the developer setup - stating all the necessary softwares required for creating the correct environment to develop the application - and about how to get started with them.
+This wiki page explains about the developer setup - stating all the necessary softwares required for creating the correct environment to develop the application - and about how to get started with them.   
+
+---   
+
+
+# Developer Setup:
+
+* Install NodeJS: We have used the “Boron” (v6) version of nodeJS. Mac users use **brew install node** to install latest version of node on their machines. NVM (Node Version Manager) can be used to maintain and switch between multiple versions of NodeJS.
+
+* Install Yarn: Yarn is used to install and manage all the required packages of nodeJS. Mac users can use **brew install yarn** to install yarn on their machines.
+
+* Install Atom: Atom is a very good IDE for developing Javascript code. It has many plugins for writing code conveniently. Other potential IDEs that can be used are Sublime text or IntelliJ IDEA.
+
+* Install create-react-app: Yarn can be used to globally install create-react-app. It is used to build react applications and sets up the required development environment. Use **yarn install –g create-react-app** to install it.
