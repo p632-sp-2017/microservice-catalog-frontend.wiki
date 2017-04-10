@@ -1,3 +1,5 @@
+---  
+
 # Introduction:
 
 Microservice Catalog project provides a comprehensive list of all the microservices developed by the developers of UITS.
@@ -17,4 +19,25 @@ This wiki page explains about the developer setup - stating all the necessary so
 
 * Install Atom: Atom is a very good IDE for developing Javascript code. It has many plugins for writing code conveniently. Other potential IDEs that can be used are Sublime text or IntelliJ IDEA.
 
-* Install create-react-app: Yarn can be used to globally install create-react-app. It is used to build react applications and it sets up the required development environment. Use **yarn install –g create-react-app** to install it.
+* Install create-react-app: Yarn can be used to globally install create-react-app. It is used to build react applications and it sets up the required development environment. Use **yarn install –g create-react-app** to install it.  
+  
+---  
+
+# Getting Started:
+
+The first step in developing this application is by creating a new Javascript react project using create-react-app. To initialize a new project and run it, use
+
+* create-react-app microServiceReactApplication
+
+This creates modules for building, testing, and packaging frontend assets and creates the required development environment. The next step shows how to start or run this application. For this, navigate to the ‘app’ folder of the generated application.
+
+* cd src/main/app
+
+* yarn install
+
+Running yarn install command while first running the project will download and install all the stated dependencies needed for a successful compile and run.
+
+* yarn start
+
+This command will start the application and opens the web browser that depicts everything developed using frontend assets.  
+
