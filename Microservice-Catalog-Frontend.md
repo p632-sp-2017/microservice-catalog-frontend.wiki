@@ -35,7 +35,7 @@ This creates modules for building, testing, and packaging frontend assets and cr
 
 * yarn install
 
-Running yarn install command while first running the project will download and install all the stated dependencies needed for a successful compile and run.
+Running yarn install command before running the project for the first time will download and install all the stated dependencies needed for a successful compilation and run.
 
 * yarn start
 
