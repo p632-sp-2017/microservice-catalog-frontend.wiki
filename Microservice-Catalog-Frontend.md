@@ -19,7 +19,11 @@ This wiki page explains about the developer setup - stating all the necessary so
 
 * Install Atom: Atom is a very good IDE for developing Javascript code. It has many plugins for writing code conveniently. Other potential IDEs that can be used are Sublime text or IntelliJ IDEA.
 
-* Install create-react-app: Yarn can be used to globally install create-react-app. It is used to build react applications and it sets up the required development environment. Use **yarn install –g create-react-app** to install it.  
+* Install create-react-app: Yarn can be used to globally install create-react-app. It is used to build react applications and it sets up the required development environment. Use **yarn install –g create-react-app** to install it.
+
+* Install Java: The ReactJS application developed has to be integrated with a Java application. This project requires Java 7 or higher to create a Spring Boot application.
+
+* Install Spring Tool Suite: STS can be used to initialize a Java Spring Boot application with well separated modules for building and testing. It provides a nice GUI for including all necessary packages like Zuul, Devtools, SpringDataMongoDB, Lombok etc., while setting up the project. A good alternative for STS is to use Eclipse IDE and manually build a Spring Boot application from scratch.  
   
 ---  
 
@@ -42,4 +46,3 @@ This wiki page explains about the developer setup - stating all the necessary so
    This command will start the application and opens the web browser that depicts everything developed using frontend assets.    
 
 2. The second step is to create a Java Spring Boot application using Eclipse IDE or Spring Tool Suite. The React application created previously is supposed to be integrated with the Java application as the project needs additional functionalities provided by Java. One of such functionalities the frontend application uses is _Zuul_ – a service built to enable security, dynamic routing, and monitoring.
-
