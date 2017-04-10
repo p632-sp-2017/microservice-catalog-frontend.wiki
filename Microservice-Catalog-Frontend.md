@@ -11,7 +11,7 @@ This wiki page explains about the developer setup - stating all the necessary so
 
 # Developer Setup:
 
-* Install NodeJS: We have used the “Boron” (v6) version of nodeJS. Mac users use **brew install node** to install latest version of node on their machines. NVM (Node Version Manager) can be used to maintain and switch between multiple versions of NodeJS.
+* Install NodeJS: This application uses the “Boron” (v6) version of nodeJS. Mac users use **brew install node** to install latest version of node on their machines. NVM (Node Version Manager) can be used to maintain and switch between multiple versions of NodeJS.
 
 * Install Yarn: Yarn is used to install and manage all the required packages of nodeJS. Mac users can use **brew install yarn** to install yarn on their machines.
 
