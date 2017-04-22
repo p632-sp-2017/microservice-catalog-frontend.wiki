@@ -6,7 +6,7 @@ Install the following softwares:
 * Node  
 * ReactJS  
 * Redux 
-
+* Yarn  
 
 From terminal:  
 Navigate to microservice-catalog-frontend  
