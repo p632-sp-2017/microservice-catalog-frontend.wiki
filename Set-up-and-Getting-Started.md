@@ -12,7 +12,7 @@ Navigate to microservice-catalog-frontend
 mvn clean package  
  
 Navigate to the target folder and run the following command:  
-java -jar <artifactID>-<version>.jar
+java -jar artifactID-version.jar
   
 java -jar mscatalog-1.0-SNAPSHOT.jar
 
